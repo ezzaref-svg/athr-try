@@ -1,5 +1,5 @@
 /* أثر: يخلي التطبيق يفتح بدون إنترنت. عند كل تحديث كبير غيّر رقم VERSION. */
-const VERSION = 'athar-v1';
+const VERSION = 'athar-v2';
 const CORE = [
   './', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/maskable-512.png',
